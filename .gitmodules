@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/vutran3/api_socialNetwork
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/vutran3/client_socialNetwork
